@@ -1,7 +1,8 @@
 # Article VIII, Section 4
 
-## Amendment (1973-11-06)
+## Amendment (1986-11-04)
 
-The 1973 amendment, which was proposed by H.J.R. No. 5 (Laws 1973) and adopted 
-at a special election held on November 6, 1973, with a vote of 31,358 for and 11,294 
-against, inserted "or widower" following "widow" in the first sentence.
+The 1986 amendment, which was proposed by H.J.R. No. 13 (Laws 1985) and 
+adopted at the general election held on November 4, 1986, by a vote of 198,766 for and 
+78,948 against, substituted "money" for "moneys" in the first and second sentences and 
+added the provisions relating to credit unions in the second sentence.
