@@ -1,8 +1,9 @@
 # Article XII, Section 4
 
-## Amendment (1986-11-04)
-
-The 1986 amendment, which was proposed by S.J.R. No. 11 (Laws 1986) and adopted 
-at the general election held on November 4, 1986, by a vote of 181,813 for and 93,731 
-against, deleted "fines and" before "forfeitures" and added "unless otherwise provided 
-by law and all fines" after "forfeitures" at the beginning of the section.
+Sec. 4. [Current school fund.] 
+All forfeitures, unless otherwise provided by law, and all fines collected under 
+general laws; the net proceeds of property that may come to the state by escheat; the 
+rentals of all school lands and other lands granted to the state, the disposition of which 
+is not otherwise provided for by the terms of the grant or by act of congress shall 
+constitute the current school fund of the state. (As amended November 2, 1971, 
+November 4, 1986 and November 5, 1996.)
