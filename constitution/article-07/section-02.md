@@ -1,10 +1,14 @@
 # Article VII, Section 2
 
-## Amendment (1961-09-19)
-
-The 1961 amendment, which was proposed by S.J.R. No. 1, § 1 (Laws 1961), and 
-adopted at the special election held on September 19, 1961, with a vote of 25,915 for 
-and 23,417 against, divided the section into three subsections, in Subsection A inserted 
-"elective" before "public office" and deleted "in the state" thereafter, inserted new matter 
-as Subsection B, in Subsection C deleted "in the state of" before "New Mexico" and set 
-off with a semicolon the proviso which had been a separate sentence.
+Sec. 2. [Qualifications for holding office.] 
+A. Every citizen of the United States who is a legal resident of the state and is a 
+qualified elector therein, shall be qualified to hold any elective public office except as 
+otherwise provided in this constitution.  
+B. The legislature may provide by law for such qualifications and standards as may 
+be necessary for holding an appointive position by any public officer or employee.  
+C. The right to hold public office in New Mexico shall not be denied or abridged on 
+account of sex, and wherever the masculine gender is used in this constitution, in 
+defining the qualifications for specific offices, it shall be construed to include the 
+feminine gender. The payment of public road poll tax, school poll tax or service on juries 
+shall not be made a prerequisite to the right of a person to vote or hold office. (As 
+amended September 20, 1921, September 19, 1961, and November 6, 1973.)
