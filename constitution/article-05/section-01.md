@@ -1,9 +1,5 @@
 # Article V, Section 1
 
-## Amendment (1958-11-04)
+## Amendment (1959-01-01)
 
-The 1958 amendment, which was proposed by S.J.R. No. 3, § 2 (Laws 1957) and 
-adopted at the general election held on November 4, 1958, with a vote of 48,884 for and 
-41,795 against, omitted "superintendent of public instruction" from list of officers and 
-added "unless otherwise provided in the constitution of New Mexico" following "who 
-shall" in the first paragraph.
+(As amended November 3, 1914, November 4, 1958, effective January 1, 1959, November 6, 1962, November 3, 1970 and November 4, 1986.)
