@@ -1,11 +1,8 @@
 # Article XII, Section 4
 
-## Amendment (1971-11-02)
+## Amendment (1986-11-04)
 
-The 1971 amendment, which was proposed by S.J.R. No. 30 (Laws 1971) and adopted 
-at the special election held on November 2, 1971, by a vote of 43,139 for and 28,945 
-
- 
- 
-against, deleted everything after the first sentence. The deleted provisions related to the 
-school tax, distribution of the current school fund and the minimum school year.
+The 1986 amendment, which was proposed by S.J.R. No. 11 (Laws 1986) and adopted 
+at the general election held on November 4, 1986, by a vote of 181,813 for and 93,731 
+against, deleted "fines and" before "forfeitures" and added "unless otherwise provided 
+by law and all fines" after "forfeitures" at the beginning of the section.
