@@ -1,7 +1,8 @@
 # Article X, Section 7
 
-## Amendment (1973-11-06)
+## Amendment (1980-11-04)
 
-The 1973 amendment of Article X, proposed by H.J.R. No. 33 (Laws 1973) and 
-adopted at the special election held on November 6, 1973, by a vote of 20,369 for and 
-19,865 against, added this section to the article.
+The 1980 amendment, which was proposed by H.J.R. No. 4 (Laws 1979) and adopted 
+at the general election held on November 4, 1980, by a vote of 132,542 for and 100,449 
+against, designated the three paragraphs of the former section as Subsection A and 
+added Subsection B.
