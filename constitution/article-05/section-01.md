@@ -1,5 +1,7 @@
 # Article V, Section 1
 
-## Amendment (1959-01-01)
+## Amendment (1962-11-06)
 
-(As amended November 3, 1914, November 4, 1958, effective January 1, 1959, November 6, 1962, November 3, 1970 and November 4, 1986.)
+The 1962 amendment, which was proposed by S.J.R. No. 3, § 1 (Laws 1961) and 
+adopted at the general election held on November 6, 1962, with a vote of 41,435 for and 
+22,383 against, added the second sentence to the first paragraph.
