@@ -1,8 +1,8 @@
 # Article XIV, Section 1
 
-## Amendment (1955-09-20)
-
-The 1955 amendment, which was proposed by H.J.R. No. 15 (Laws 1955) and 
-adopted at a special election held on September 20, 1955, by a vote of 18,702 for and 
-12,036 against, changed the names of the insane asylum and the reform school, 
-respectively, to the state hospital and the boys' school.
+Section 1. [State institutions.] 
+The penitentiary at Santa Fe, the miners' hospital at Raton, the New Mexico state 
+hospital at Las Vegas, the New Mexico boys' school at Springer, the girls' welfare home 
+at Albuquerque, the Carrie Tingley crippled children's hospital at Truth or 
+Consequences and the Los Lunas mental hospital at Los Lunas are hereby confirmed 
+as state institutions. (As amended September 20, 1955 and November 8, 1960.)
