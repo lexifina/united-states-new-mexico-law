@@ -1,9 +1,8 @@
 # Article VIII, Section 10
 
-## Amendment (1976-11-02)
+## Amendment (1982-11-02)
 
-The 1976 amendment, which was proposed by H.J.R. No. 5 (Laws 1975) and adopted 
-at the general election held on November 2, 1976, with a vote of 155,365 for and 99,386 
-against, added a new Section 10 to Article VIII. The resolution did not state whether the 
-provision would be a new Section 10, but the former compiler so designated it, and the 
-present compiler has left it as such for the sake of consistency.
+The 1982 amendment, which was proposed by H.J.R. No. 12 (Laws 1981) and 
+adopted at the general election held on November 2, 1982, by a vote of 125,727 for and 
+125,324 against, deleted the third sentence of the first paragraph, as set out in the 
+original pamphlet.
