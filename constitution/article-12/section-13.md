@@ -1,9 +1,5 @@
 # Article XII, Section 13
 
-## Amendment (1949-09-20)
+## Amendment (1950-01-01)
 
-The 1949 amendment, proposed by S.J.R. No. 11 (Laws 1949), adopted by the people 
-at a special election held on September 20, 1949 by a vote of 16,918 for and 10,596 
-against and took effect on January 1, 1950, inserted the requirement that regents be 
-qualified electors, changed their term of office from four to six years with staggered 
-terms and added the second paragraph.
+(As amended September 20, 1949, effective January 1, 1950, November 4, 1986, November 8, 1994, November 4, 2014 and November 3, 2026.)
