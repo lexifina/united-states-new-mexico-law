@@ -1,11 +1,10 @@
 # Article XII, Section 7
 
-## Amendment (1996-11-05)
+## Amendment (2003-09-23)
 
-The 1996 amendment, proposed by S.J.R. No. 2 (Laws 1996) and adopted at the 
-general election held November 5, 1996 by a vote of 307,442 for and 153,021 against, 
-added Subsections A, D, E, and F and rewrote the remainder of the section. Section 6 
-of S.J.R. No. 2 (Laws 1996) provides that this amendment shall not become effective 
-without the consent of the United States congress. The United States Congress 
-approved the amendment in P.L. 105-37, 111 Stat. 1113, the New Mexico Statehood 
-and Enabling Act Amendments of 1997, approved August 7, 1997.
+The 2003 amendment, proposed by S.J.R. Nos. 6 (Laws 2003) and adopted at the 
+special election held September 23, 2003 by a vote of 92,198 for and 92,003 against, 
+rewrote Subsection F, which had provided that annual distributions from the fund were 
+to increase by 2% per year until the annual distributions reached a maximum value of 
+4.7% of the average of the year-end market values of the fund for the preceding five 
+calendar years, and added Subsections G and H.
