@@ -1,9 +1,8 @@
 # Article IV, Section 10
 
-## Amendment (1982-11-02)
+## Amendment (1996-11-05)
 
-The 1982 amendment, which was proposed by H.J.R. No. 1 (Laws 1982) and adopted 
-at the general election held on November 2, 1982, by a vote of 148,486 for and 112,763 
-against, substituted "seventy-five dollars ($75.00)" for "forty dollars," "twenty-five cents 
-($.25)" for "ten cents" and "Article 4, Section 5" for "Section 5, Article IV" in Subsection 
-A and inserted "of this section" following "Subsection A" in Subsection B.
+The 1996 amendment, which was proposed by H.J.R. No. 3 (Laws 1996) and adopted 
+at the general election held November 5, 1996, by a vote of 309,927 for and 155,265 
+against, substituted the internal revenue service per diem and standard mileage rate for 
+the $75 per diem and the $.25 mileage rate in Subsection A.
