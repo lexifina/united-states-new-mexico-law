@@ -1,0 +1,8 @@
+# Title 14 Chapter 1: HOUSING GENERAL PROVISIONS
+
+CHAPTER 1: HOUSING GENERAL PROVISIONS 
+PART 1: GENERAL PROVISIONS [REPEALED] 
+[This part was repealed effective July 1, 2004] 
+PART 2-4: [RESERVED]  
+PART 5: RECERTIFICATION [REPEALED] 
+[This part was repealed effective July 1, 2004]
