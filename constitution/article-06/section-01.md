@@ -1,7 +1,8 @@
 # Article VI, Section 1
 
-## Amendment (1965-09-28)
-
-The 1965 amendment, which was proposed by S.J.R. No. 5, § 1 (Laws 1965) and 
-adopted at a special election held on September 28, 1965, with a vote of 31,582 for and 
-18,477 against, added the words "a court of appeals" after "a supreme court."
+Section 1. [Judicial power vested.] 
+The judicial power of the state shall be vested in the senate when sitting as a court 
+of impeachment, a supreme court, a court of appeals, district courts; probate courts, 
+magistrate courts and such other courts inferior to the district courts as may be 
+established by law from time to time in any district, county or municipality of the state. 
+(As amended September 28, 1965, and November 8, 1966.)
