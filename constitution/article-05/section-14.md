@@ -1,9 +1,12 @@
 # Article V, Section 14
 
-## Amendment (1967-11-07)
+Sec. 14. [State transportation commission.] 
+There is created a "state transportation commission". The members of the state 
+transportation commission shall be appointed, shall have such power and shall perform 
 
-The 1967 amendment of this section, which was proposed by S.J.R. No. 3, § 1 (Laws 
-1967) and was adopted at the special election held on November 7, 1967, with a vote of 
-27,598 for and 25,338 against, repealed the former N.M. Const., art. V, § 14, and 
-enacted the above section, creating a state highway commission to be appointed and 
-removed and have such powers and duties as might be provided by law.
+ 
+ 
+such duties as may be provided by law. Notwithstanding the provisions of Article 5, 
+Section 5 of the constitution of New Mexico, state transportation commissioners shall 
+only be removed as provided by law. (As repealed and reenacted November 7, 1967; as 
+amended November 5, 2002.)
