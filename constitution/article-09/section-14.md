@@ -1,8 +1,7 @@
 # Article IX, Section 14
 
-## Amendment (1971-11-02)
+## Amendment (1974-11-05)
 
-The 1971 amendment, which was proposed to H.J.R. No. 15 (Laws 1971) and adopted 
-at the special election held on November 2, 1971, with a vote of 38,002 for and 37,008 
-against, added the provision regarding a veterans' scholarship program at the end of the 
-first sentence and added the second sentence.
+The 1974 amendment, which was proposed by House Floor Substitute for H.J.R. No. 7 
+(Laws 1974) and adopted at the general election held on November 5, 1974 with a vote 
+of 77,761 for and 49,294 against, added the last sentence.
