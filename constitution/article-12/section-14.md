@@ -1,7 +1,13 @@
 # Article XII, Section 14
 
-## Amendment (1973-11-06)
-
-The 1973 amendment to Article XII, which was proposed by H.J.R. No. 21 (Laws 1973) 
-and adopted at the special election held on November 6, 1973, by a vote of 22,227 for 
-and 19,929 against, added this section.
+Sec. 14. [Recall of local school board members.] 
+Any elected local school board member is subject to recall by the voters of the 
+school district from which elected. A petition for a recall election must cite grounds of 
+malfeasance or misfeasance in office or violation of the oath of office by the member 
+concerned. The recall petition shall be signed by registered voters not less in number 
+than thirty-three and one-third percent of those who voted for the office at the last 
+preceding election at which the office was voted upon. Procedures for filing petitions 
+and for determining validity of signatures shall be as provided by law. If at the special 
+election a majority of the votes cast on the question of recall are in favor thereof, the 
+local school board member is recalled from office and the vacancy shall be filled as 
+provided by law. (As added November 6, 1973; and as amended November 4, 1986.)
