@@ -1,8 +1,8 @@
 # Article II, Section 13
 
-## Amendment (1980-11-04)
+## Amendment (1988-11-08)
 
-The 1980 amendment, which was proposed by H.J.R No. 9 (Laws 1979) and adopted 
-at the general election held on November 4, 1980, by a vote of 157,992 for and 88,033 
-against, provided for the denial of bail in certain instances; and after the first paragraph, 
-added the second paragraph, including Subparagraphs A and B.
+The 1988 amendment, which was proposed by H.J.R No. 1 (Laws 1988) and adopted 
+at the general election held on November 8, 1988, by a vote of 278,909 for and 95,156 
+against, specified that the provisions for bail apply to defendants prior to conviction; and 
+in the first paragraph, after "All persons shall", added "before conviction".
