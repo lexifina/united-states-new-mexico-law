@@ -1,5 +1,11 @@
 # Article XII, Section 13
 
-## Amendment (1950-01-01)
+## Amendment (1986-11-04)
 
-(As amended September 20, 1949, effective January 1, 1950, November 4, 1986, November 8, 1994, November 4, 2014 and November 3, 2026.)
+The 1986 amendment, proposed by H.J.R. No. 5 (Laws 1986) and adopted at the 
+general election held on November 4, 1986 by a vote of 164,385 for and 108,118 
+
+ 
+ 
+against, added "except the University of New Mexico" near the beginning of the first 
+paragraph and added the present second paragraph.
