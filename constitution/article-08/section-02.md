@@ -1,7 +1,19 @@
 # Article VIII, Section 2
 
-## Amendment (1933-09-19)
+Sec. 2. [Property tax limits; exception.] 
+Taxes levied upon real or personal property for state revenue shall not exceed four 
+mills annually on each dollar of the assessed valuation thereof except for the support of 
 
-The 1933 amendment, which was proposed by S.J.R. No. 21 (Laws 1933) and adopted 
-at a special election held on September 19, 1933, with a vote of 41,393 for and 27,541 
-against, added the proviso.
+ 
+ 
+the educational, penal and charitable institutions of the state, payment of the state debt 
+and interest thereon; and the total annual tax levy upon such property for all state 
+purposes exclusive of necessary levies for the state debt shall not exceed ten mills; 
+provided, however, that taxes levied upon real or personal tangible property for all 
+purposes, except special levies on specific classes of property and except necessary 
+levies for public debt, shall not exceed twenty mills annually on each dollar of the 
+assessed valuation thereof, but laws may be passed authorizing additional taxes to be 
+levied outside of such limitation when approved by at least a majority of the qualified 
+electors of the taxing district who paid a property tax therein during the preceding year 
+voting on such proposition. (As amended November 3, 1914, September 19, 1933, and 
+November 7, 1967.)
