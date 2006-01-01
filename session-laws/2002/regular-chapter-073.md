@@ -1,0 +1,12 @@
+# Laws 2002, Chapter 73
+
+CHAPTER 73 
+CHAPTER 73, LAWS 2002  
+ AN ACT  
+CREATING THE TAOS BRANCH COMMUNITY COLLEGE.  
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF NEW MEXICO:  
+ "Section 1. CREATION OF THE TAOS BRANCH COMMUNITY COLLEGE OF 
+THE UNIVERSITY OF NEW MEXICO.--On July 1, 2003, the "Taos branch community 
+college" of the university of New Mexico is created."  
+________________________________  
+HOUSE BILL 171, AS AMENDED
