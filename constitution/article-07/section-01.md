@@ -1,13 +1,11 @@
 # Article VII, Section 1
 
-## Amendment (1967-11-07)
+## Amendment (2008-11-04)
 
-The 1967 amendment, which was proposed by H.J.R. No. 7, § 1 (Laws 1967) and 
-adopted at the special election held on November 7, 1967, with a vote of 42,101 for and 
-9,757 against, in the first paragraph, deleted "male" before "citizen" and "Indians not 
-taxed" before "shall be qualified to vote" in the first sentence; added the second 
-sentence relating to absentee voting; and deleted a provision at the end of the 
-paragraph relating to women's suffrage in school elections.  
-The supreme court issued a writ of mandamus requiring the canvassing board to certify 
-the passage of the amendment. See State ex rel. Witt v. State Canvassing Bd., 78 N.M. 
-682, 437 P.2d 143 (1968).
+The 2008 amendment, proposed by S.J.R No. 4 (Laws 2008) and adopted at the 
+general election held on November 4, 2008, by a vote of 512,962 for and 175,767 
+against, provided for school elections to be held at the same time as other nonpartisan 
+elections; in the first paragraph, after "the precinct in which", deleted "he" and added 
+"the person", and after "different times from", deleted "other" and added "partisan"; and 
+in the second paragraph, after "secrecy of the ballot", deleted the comma and added 
+"and".
