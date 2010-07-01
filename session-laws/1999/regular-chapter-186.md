@@ -1,0 +1,94 @@
+# Laws 1999, Chapter 186
+
+CHAPTER 186 
+RELATING TO CAPITAL PROJECTS; AMENDING THE NEW MEXICO FINANCE 
+AUTHORITY ACT; CREATING A WATER AND WASTEWATER PROJECT GRANT 
+FUND AND PROVIDING FOR GRANTS FOR WATER AND WASTEWATER 
+PROJECTS; AUTHORIZING THE NEW MEXICO FINANCE AUTHORITY TO ISSUE 
+REVENUE BONDS PAYABLE FROM THE PUBLIC PROJECT REVOLVING FUND 
+FOR THE WATER AND WASTEWATER PROJECT GRANT FUND; DECLARING AN 
+EMERGENCY.  
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF NEW MEXICO:  
+Chapter 186 Section 1 
+Section 1. Section 6-21-6.1 NMSA 1978 (being Laws 1994, Chapter 145, Section 2, as 
+amended) is amended to read:  
+"6-21-6.1. PUBLIC PROJECT REVOLVING FUND--APPROPRIATIONS TO OTHER 
+FUNDS.--  
+A. The authority and the department of environment may enter into a joint powers 
+agreement pursuant to the Joint Powers Agreements Act for the purpose of describing 
+and allocating duties and responsibilities with respect to creation of an integrated loan 
+and grant program to be financed through issuance of bonds payable from the public 
+project revolving fund. The bonds may be issued in installments or at one time by the 
+authority in amounts authorized by law. The aggregate amount of bonds authorized and 
+outstanding pursuant to this subsection shall not be greater than the amount of bonds 
+that may be annually repaid from an amount not to exceed thirty-five percent of the 
+governmental gross receipts tax proceeds distributed to the public project revolving fund 
+in the preceding fiscal year. The net proceeds may be used for purposes of the water 
+and wastewater project grant fund as specified in the New Mexico Finance Authority Act 
+or for purposes of the Wastewater Facility Construction Loan Act, the Rural 
+Infrastructure Act, the Solid Waste Act or the Drinking Water State Revolving Loan Fund 
+Act.  
+B. Public projects funded pursuant to the Wastewater Facility Construction Loan Act, 
+the Rural Infrastructure Act, the Solid Waste Act or the Drinking Water State Revolving 
+Loan Fund Act shall not require specific authorization by law as required in Sections 6-
+21-6 and 6-21-8 NMSA 1978.  
+C. At the end of each fiscal year, after all debt service charges, replenishment of 
+reserves and administrative costs on all outstanding bonds, notes or other obligations 
+payable from the public project revolving fund are satisfied, an aggregate amount not to 
+exceed thirty-five percent of the governmental gross receipts tax proceeds distributed to 
+the public project revolving fund in the preceding fiscal year less all debt service 
+charges and administrative costs of the authority paid in the preceding fiscal year on 
+
+ 
+ 
+bonds issued pursuant to this section may be appropriated by the legislature from the 
+public project revolving fund to the following funds for local infrastructure financing:  
+(1) the wastewater facility construction loan fund for purposes of the Wastewater Facility 
+Construction Loan Act;  
+(2) the rural infrastructure revolving loan fund for purposes of the Rural Infrastructure 
+Act;  
+(3) the solid waste facility grant fund for purposes of the Solid Waste Act;  
+(4) the drinking water state revolving loan fund for purposes of the Drinking Water State 
+Revolving Loan Fund Act; or  
+(5) the water and wastewater project grant fund for purposes specified in the New 
+Mexico Finance Authority Act.  
+D. The authority and the department of environment in coordination with the New 
+Mexico finance authority oversight committee may recommend annually to each regular 
+session of the legislature amounts to be appropriated to the funds listed in Subsection C 
+of this section for local infrastructure financing."  
+Chapter 186 Section 2 
+Section 2. A new section of the New Mexico Finance Authority Act is enacted to read:  
+"WATER AND WASTEWATER PROJECT GRANT FUND--CREATION--
+ADMINISTRATION--PURPOSES.--  
+A. There is created in the authority the "water and wastewater project grant fund", which 
+shall be administered by the authority. The authority is authorized to establish 
+procedures required to administer the fund in accordance with the New Mexico Finance 
+Authority Act.  
+B. The following shall be deposited directly into the water and wastewater project grant 
+fund:  
+(1) the net proceeds from the sale of bonds issued pursuant to the provisions of Section 
+6-21-6.1 NMSA 1978 for the purposes of the water and wastewater project grant fund 
+and payable from the public project revolving fund;  
+(2) money appropriated by the legislature to implement the provisions of this section; 
+and  
+(3) any other public or private money dedicated to the fund.  
+
+ 
+ 
+C. Money in the water and wastewater project grant fund is appropriated to the authority 
+to make grants to qualified entities for water or wastewater public projects pursuant to 
+specific authorization by law for each project and to pay administrative costs of the 
+water and wastewater project grant program.  
+D. The authority shall adopt rules governing the terms and conditions of grants made 
+from the water and wastewater project grant fund. Grants may be made from the fund 
+only with participation from the qualified entity in the form of a local match. The local 
+match requirement shall be determined by a sliding scale based on the qualified entitys 
+financial capacity to pay a portion of the project from local resources. Grants from the 
+water and wastewater project grant fund may be made only as all or part of financing for 
+a complete project after the authority has determined that the financing for the complete 
+project is cost effective."  
+Chapter 186 Section 3 
+Section 3. EMERGENCY.--It is necessary for the public peace, health and safety that 
+this act take effect immediately.  
+SENATE BILL 662  
+SIGNED April 6, 1999
