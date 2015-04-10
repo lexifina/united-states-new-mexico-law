@@ -1,0 +1,36 @@
+# Laws 2015, Chapter 142
+
+Chapter 142 Section 1 Laws 2015 
+ SECTION 1. APPROPRIATION.--One million eight hundred thousand dollars 
+($1,800,000) is appropriated from the public project revolving fund to the drinking water 
+state revolving loan fund for expenditure in fiscal year 2016 and subsequent fiscal years 
+to provide state matching funds for federal Safe Drinking Water Act projects and to carry 
+out the purposes of the Drinking Water State Revolving Loan Fund Act. Any 
+unexpended or unencumbered balance remaining at the end of a fiscal year shall not 
+revert to the public project revolving fund.  
+Chapter 142 Section 2 Laws 2015 
+ SECTION 2. EFFECTIVE DATE.--The effective date of the provisions of this act 
+is July 1, 2015.  
+________________________________  
+Senate Bill 552  
+Approved April 10, 2015  
+LAWS 2015, CHAPTER 143 
+AN ACT  
+RELATING TO THE FILM PRODUCTION TAX CREDIT ACT; PROVIDING THAT THE 
+FILM PRODUCTION TAX CREDIT ONLY APPLIES TO FILM PRODUCTION 
+COMPANIES THAT COMMENCE PRINCIPAL PHOTOGRAPHY PRIOR TO JANUARY 
+1, 2016; CREATING NEW CREDITS AND DEFINITIONS FOR FILM PRODUCTION 
+COMPANIES THAT COMMENCE PRINCIPAL PHOTOGRAPHY ON AND AFTER 
+JANUARY 1, 2016; PROVIDING THAT ALL CREDITS PROVIDED BY THE FILM 
+PRODUCTION TAX CREDIT ACT ARE SUBJECT TO THE SAME AGGREGATE CAP; 
+LIMITING THE TYPES OF DIRECT PRODUCTION EXPENDITURES THAT MAY BE 
+ELIGIBLE FOR ADDITIONAL CREDIT; EXCLUDING PAYMENTS TO CERTAIN 
+ARTISTS FROM THE LIMITATION OF DIRECT PRODUCTION EXPENDITURES; 
+AMENDING AND CREATING DEFINITIONS USED IN THE FILM PRODUCTION TAX 
+CREDIT ACT; LIMITING THE TYPES OF DIRECT PRODUCTION EXPENDITURES 
+
+ 
+ 
+PAID TO A NONRESIDENT PERFORMING ARTIST THAT ARE ELIGIBLE FOR THE 
+CREDIT.  
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF NEW MEXICO:
