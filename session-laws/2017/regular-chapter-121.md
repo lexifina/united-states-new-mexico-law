@@ -1,0 +1,42 @@
+# Laws 2017, Chapter 121
+
+Chapter 121 Section 1 Laws 2017 
+ SECTION 1. A new section of Chapter 40 NMSA 1978 is enacted to read:  
+  "TERMINATION OF PARENTAL RIGHTS--CONCEPTION RESULTING FROM 
+CRIMINAL SEXUAL PENETRATION.--  
+  A. At any time, a biological parent may petition the court for termination of 
+the parental rights of a child's other biological parent, where that other biological parent 
+has been convicted of criminal sexual penetration and where the criminal sexual 
+penetration resulted in the conception and birth of the child. The court shall grant the 
+petition if the court determines by clear and convincing evidence that the child was 
+conceived as a result of the criminal sexual penetration for which the other biological 
+parent was convicted.  
+  B. In a proceeding that involves a child subject to the federal Indian Child 
+Welfare Act of 1978, the grounds for any attempted termination shall be proved beyond 
+a reasonable doubt and shall meet the requirements set forth in that act, and the court 
+shall, in a termination order, make specific findings that those requirements were met.  
+  C. A determination pursuant to Subsection A of this section or proof 
+pursuant to Subsection B of this section creates a presumption that termination of 
+parental rights is in the best interest of the child.  
+  D. As used in this section, "criminal sexual penetration" means aggravated 
+criminal sexual penetration in the first degree and criminal sexual penetration in the first, 
+second or third degree pursuant to the laws of this state or an equivalent offense 
+pursuant to the laws of another jurisdiction, territory or possession of the United States 
+or an Indian nation, tribe or pueblo."  
+Chapter 121 Section 2 Laws 2017 
+ SECTION 2. EFFECTIVE DATE.--The effective date of the provisions of this act 
+is July 1, 2017.  
+________________________________  
+Senate Bill 45 aa  
+Approved April 6, 2017  
+
+ 
+ 
+LAWS 2017, CHAPTER 122 
+AN ACT  
+RELATING TO COMMUNICATIONS; AMENDING, REPEALING AND ENACTING 
+SECTIONS OF THE ENHANCED 911 ACT AND AMENDING A SECTION OF THE 
+ENHANCED 911 BOND ACT TO PROVIDE FOR SURCHARGES TO BE IMPOSED 
+ON COMMUNICATIONS SERVICES, INCLUDING VOICE-OVER-INTERNET 
+PROTOCOL SUBSCRIPTIONS AND ELECTRONIC DATA NETWORKS.  
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF NEW MEXICO:
