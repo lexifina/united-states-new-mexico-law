@@ -1,0 +1,5 @@
+# The Human Services Department - Medical Assistance Division reviewed at its 10/16/2019 hearing, 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement filed 12/17/2013. The Department has decided to repeal 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement filed 12/17/2013 and replace it with 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement, adopted 11/22/2019 and effective 1/1/2020. (8-321-2repeal)
+
+New Mexico Register / Volume XXX, Issue 23 / December 17, 2019
+
+The Human Services Department - Medical Assistance Division reviewed at its 10/16/2019 hearing, 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement filed 12/17/2013. The Department has decided to repeal 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement filed 12/17/2013 and replace it with 8.321.2 NMAC, Specialized Behavioral Health Provider Enrollment and Reimbursement, adopted 11/22/2019 and effective 1/1/2020.
