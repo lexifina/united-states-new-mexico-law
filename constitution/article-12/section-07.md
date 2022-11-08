@@ -1,20 +1,57 @@
 # Article XII, Section 7
 
-## Amendment (2014-11-04)
+Sec. 7. [Investment of permanent school fund.]  
+A. As used in this section, "land grant permanent funds" means the permanent 
+school fund described in Article 12, Section 2 of this constitution and all other 
+permanent funds derived from lands granted or confirmed to the state by the act of 
+congress of June 20, 1910, entitled "An act to enable the people of New Mexico to form 
+a constitution and state government and be admitted into the union on an equal footing 
+with the original states.". 
+B. The land grant permanent funds shall be invested by the state investment officer 
+in accordance with policy rules promulgated by the state investment council. 
+C. In making investments, the state investment officer, under the supervision of the 
+state investment council, shall invest and manage the land grant permanent funds in 
+accordance with the Uniform Prudent Investor Act [45-7-601 to 45-7-612 NMSA 1978]. 
+D. The legislature may establish criteria for investing the land grant permanent 
+funds if the criteria are enacted by a three-fourths' vote of the members elected to each 
+house, but investment of the land grant permanent funds is subject to the following 
+restrictions: 
+(1) not more than sixty-five percent of the book value of the land grant 
+permanent funds shall be invested at any given time in corporate stocks; 
 
-The 2014 amendment, proposed by H.J.R. No. 16 (Laws 2014) and adopted at the 
-general election held on November 4, 2014 by a vote of 225,641 for and 202,072 
-against, increased the duty of care for the management and investment of the fund; 
-removed the restriction on the percentage of the fund that may be invested in 
-international securities; increased the threshold amount for distributions in addition to 
-the annual distribution; in Subsection C, after "state investment council, shall", deleted 
-"exercise the judgment and care under the circumstances then prevailing that 
-businessmen of ordinary prudence, discretion and intelligence exercise in the 
-management of their own affairs not in regard to speculation but in regard to the 
-permanent disposition of their funds, considering the probable income as well as the 
-probable safety of their capital" and added "invest and manage the fund in accordance 
-with the Uniform Prudent Investor Act"; in Subsection D, deleted former Paragraph (4) 
-which provided that "not more than fifteen percent of the book value of the fund may be 
-invested in international securities at any single time"; and in Subsection G, after "five 
-calendar years is less than", deleted "five billion eight hundred million dollars 
-($5,800,000,000)" and added "ten billion dollars ($10,000,000,000)".
+ 
+ 
+(2) not more than ten percent of the voting stock of a corporation shall be 
+held; and  
+(3) stocks eligible for purchase shall be restricted to those stocks of 
+businesses listed upon a national stock exchange or included in a nationally recognized 
+list of stocks. 
+E. All additions to the land grant permanent funds and all earnings, including 
+interest, dividends and capital gains from investment of the land grant permanent funds 
+shall be credited to the land grant permanent funds. 
+F. The annual distributions from the land grant permanent funds to the beneficiaries 
+specified in the Ferguson Act and the Enabling Act shall be five percent of the average 
+of the year-end market values of the land grant permanent funds for the immediately 
+preceding five calendar years. 
+G. In addition to the annual distributions made pursuant to Subsection F of this 
+section, unless suspended pursuant to Subsection J of this section, an annual 
+distribution of one and one-fourth percent of the average of the year-end market value 
+of the permanent school fund for the immediately preceding five calendar years shall be 
+made as provided in Subsection H of this section; provided that the additional 
+distribution shall not be made in any fiscal year if the average of the year-end market 
+values of the land grant permanent funds for the immediately preceding five calendar 
+years is less than seventeen billion dollars ($17,000,000,000). 
+H. Unless suspended pursuant to Subsection G or J of this section, the additional 
+distribution from the permanent school fund provided for in Subsection G of this section 
+shall be as follows and as provided by law: 
+(1) forty percent of the additional distribution shall be for the public school 
+permanent fund beneficiary for enhanced instruction for students at risk of failure, 
+extending the school year and public school teacher compensation; and 
+(2) sixty percent of the additional distribution shall be for the provision of early 
+childhood education. 
+I. As used in this section, "early childhood education" means nonsectarian and 
+nondenominational education for children until they are eligible for kindergarten. 
+J. The legislature, by a three-fifths' vote of the members elected to each house, 
+may suspend any additional distribution provided for in Subsection G of this section.  
+(As amended November 4, 1958, September 23, 1965, November 6, 1990, November 
+5, 1996, September 23, 2003, November 4, 2014 and November 8, 2022.)
