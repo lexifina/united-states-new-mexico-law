@@ -1,0 +1,13 @@
+# Laws 2023, Chapter 7
+
+Chapter 7 Section 1 Laws 2023 
+SECTION 1. Laws 2019, Chapter 227, Section 15 is amended to read: 
+"SECTION 15. DELAYED REPEAL.--Laws 2019, Chapter 227, Section 13 is 
+repealed effective July 1, 2028." 
+LAWS 2023, CHAPTER 8 
+Senate Bill 47, aa 
+Approved March 15, 2023 
+AN ACT 
+RELATING TO DRIVER'S LICENSES; CHANGING THE PENALTIES FOR THE 
+SUSPENSION OF A DRIVER'S LICENSE. 
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF NEW MEXICO:
