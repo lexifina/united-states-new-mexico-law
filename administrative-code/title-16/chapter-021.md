@@ -1,0 +1,33 @@
+# Title 16 Chapter 21: PODIATRISTS [REPEALED]
+
+CHAPTER 21: PODIATRISTS [REPEALED] 
+PART 1: GENERAL PROVISIONS [REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 2: FEES [REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 3: LICENSE BY EXAM [REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 4: EXPEDITED LICENSE BY RECIPROCITY [REPEALED]  
+[This part was repealed July 29, 2025.] 
+PART 5: TEMPORARY LICENSE AND EMERGENCY LICENSE 
+[REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 6: LICENSURE FOR MILITARY SERVICE MEMBERS, SPOUSES 
+AND VETERANS [REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 7: LICENSE EXPIRATION AND RENEWAL [REPEALED] 
+[This part was repealed December 9, 2025.] 
+
+ 
+ 
+PART 8: CONTINUING EDUCATION [REPEALED] 
+[This part was repealed December 9, 2025.] 
+PART 9: MANAGEMENT OF PAIN WITH CONTROLLED SUBSTANCES 
+[REPEALED] 
+[This part was repealed July 29, 2025.] 
+PART 10: LAPSE OF LICENSE AND REINSTATEMENT [REPEALED]  
+[This part was repealed December 9, 2025.] 
+PART 11: DISCIPLINARY PROCEEDINGS [REPEALED] 
+[This part was repealed December 9, 2025.] 
+PART 12: MANAGEMENT OF MEDICAL RECORDS [REPEALED] 
+[This part was repealed July 29, 2025.]
