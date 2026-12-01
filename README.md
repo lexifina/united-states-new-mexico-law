@@ -1,5 +1,10 @@
 # New Mexico law: law history in git
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="data/effort-dark.svg">
+<img alt="New Mexico law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
+</picture>
+
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: global-law reads this repository at `united-states/new-mexico/acts/`.
 
 New Mexico law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes, as git history: 9,002 dated versions of 8,881 files from 1911-01-21 to 2026-11-30: constitution 268 files; code 81 files; session laws 5,751 files, 1990-2026; administrative code 464 files; register 1,148 files, 2002-2026; court rules 42 files; city codes (1 city) 1,127 files.
