@@ -1,0 +1,14 @@
+{
+  "corpus": "us/new-mexico/acts",
+  "path": "united-states/new-mexico/acts",
+  "name": "New Mexico law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
+  "label": "New Mexico law",
+  "language": "en",
+  "coverage": "9,002 dated versions of 8,881 files from 1911-01-21 to 2026-11-30: constitution 268 files; code 81 files; session laws 5,751 files, 1990-2026; administrative code 464 files; register 1,148 files, 2002-2026; court rules 42 files; city codes (1 city) 1,127 files",
+  "history": "in-force",
+  "history_from": "1911-01-21",
+  "record_to": "2026-11-30",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "record_note": "Built by Lexifina's US acquisition run of 2026-11-30 to 2026-12-01: one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)')."
+}
