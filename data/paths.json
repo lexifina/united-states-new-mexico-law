@@ -1,0 +1,24 @@
+{
+"layout": "the folders the builder gives each act",
+"since": "2026-12-20",
+"carry": [],
+"place": [
+[
+".+",
+"\\g<0>"
+]
+],
+"paths": {
+"register/2019/volume-xxxii-issue-17-1-10-14.md": "register/2019/volume-xxx-issue-17-1-10-14.md",
+"register/2019/volume-xxxii-issue-17-1-10-16.md": "register/2019/volume-xxx-issue-17-1-10-16.md",
+"register/2019/volume-xxxii-issue-17-16-10-16.md": "register/2019/volume-xxx-issue-17-16-10-16.md",
+"register/2019/volume-xxxii-issue-17-16-10-16repeal.md": "register/2019/volume-xxx-issue-17-16-10-16repeal.md",
+"register/2019/volume-xxxii-issue-17-19-31-6.md": "register/2019/volume-xxx-issue-17-19-31-6.md",
+"register/2019/volume-xxxii-issue-17-8-26-4emergency.md": "register/2019/volume-xxx-issue-17-8-26-4emergency.md",
+"register/2022/volume-xxxii-issue-16-19-15-2amend.md": "register/2022/volume-xxxiii-issue-16-19-15-2amend.md",
+"register/2022/volume-xxxii-issue-16-19-15-7amend.md": "register/2022/volume-xxxiii-issue-16-19-15-7amend.md",
+"register/2022/volume-xxxii-issue-16-19-31-22repeal.md": "register/2022/volume-xxxiii-issue-16-19-31-22repeal.md",
+"register/2022/volume-xxxii-issue-16-7-1-19.md": "register/2022/volume-xxxiii-issue-16-7-1-19.md"
+},
+"note": "On 2026-12-20, 10 acts held twice (a second copy with the same files under another name) were reduced to one copy; paths maps each removed name to the copy kept, so readers find it under either name."
+}
