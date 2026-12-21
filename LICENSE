@@ -1,0 +1,22 @@
+The legal texts come from these publishers (each version's `Source:` trailer names the page it was copied from):
+
+  New Mexico Compilation Commission, NMOneSource (https://nmonesource.com): the constitution, the code (NMSA 1978),
+  the session laws and the court rules.
+  New Mexico State Records Center and Archives (https://www.srca.nm.gov): the New Mexico Administrative Code and the
+  New Mexico Register.
+  City of Albuquerque, Legistar (https://cabq.legistar.com): Albuquerque's ordinances.
+  Retrieved 30 November to 1 December 2026.
+
+Constitution, statute, regulation and ordinance text is not copyrightable: under the government edicts doctrine, as the
+Supreme Court applied it in Georgia v. Public.Resource.Org, Inc., 590 U.S. 255 (2020), no one holds copyright in the
+laws that legislators and officials make in their official capacity. Annotations, headnotes and other editorial
+material that a publisher claims copyright in are not used. The publishers' own terms of use for their websites are
+not restated here; this repository does not confirm them.
+
+Changes made by Lexifina: each version was converted to Markdown, one paragraph per line, and the versions were
+arranged as git commits on the day each took effect, credited to the body that made it. The wording of the law was not
+changed. None of the publishers endorses this repository.
+
+Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are
+dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
